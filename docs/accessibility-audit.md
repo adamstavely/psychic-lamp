@@ -124,7 +124,7 @@ What Build adds, and how it meets the criteria:
 - An icon-only button's native button was 0×0 (clicks reached it through the chip), so voice control and screen
   magnifiers might not find a target. It now fills the chip.
 
-Donovan vendors 0.29.1, so the workarounds are gone. `apps/web/e2e/trenchcoat-known.ts` lists any Trench Coat issue
+Donovan vendors 0.37.0, so the workarounds are gone. `apps/web/e2e/trenchcoat-known.ts` lists any Trench Coat issue
 still worked around, with the release that fixes it, and a test fails once that release is installed.
 
 ## Open
